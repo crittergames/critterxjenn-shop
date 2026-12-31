@@ -1,0 +1,431 @@
+<!-- =========================================================================
+  CRITTER x JENN — FOURTHWALL CUSTOM CODE SECTION: 3D MASCOT WARDROBE
+  Where to paste: Fourthwall Dashboard -> Site design -> Layout -> Home ->
+  + Add page section -> Custom code
+  ========================================================================= -->
+
+<style>
+  .cxj-wardrobe-{{ section.id }} {
+    --cxj-cream: #FAF7F2;
+    --cxj-card: #FFFFFF;
+    --cxj-ink: #18161A;
+    --cxj-muted: #5F5A63;
+    --cxj-critter: #C91320;
+    --cxj-critter-deep: #69070D;
+    --cxj-owa: #DE1C69;
+    --cxj-owa-deep: #9B4366;
+    --cxj-border: rgba(24, 22, 26, 0.10);
+
+    background: var(--cxj-cream);
+    color: var(--cxj-ink);
+    padding: 56px 20px;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .cxj-wardrobe-{{ section.id }} * {
+    box-sizing: border-box;
+  }
+
+  .cxj-w-shell-{{ section.id }} {
+    max-width: 1140px;
+    margin: 0 auto;
+    background: var(--cxj-card);
+    border: 2px solid var(--cxj-border);
+    border-radius: 28px;
+    box-shadow: 0 20px 50px rgba(24, 22, 26, 0.07);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+
+  .cxj-w-stage-{{ section.id }} {
+    position: relative;
+    min-height: 520px;
+    background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F4EFE7 75%, #EAE2D6 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+
+  .cxj-w-stage-{{ section.id }}[data-brand="critter"] {
+    background: radial-gradient(circle at 50% 40%, #FFF8F8 0%, #F7EAEB 72%, #EEDADB 100%);
+  }
+
+  .cxj-w-stage-{{ section.id }}[data-brand="owa"] {
+    background: radial-gradient(circle at 50% 40%, #FFF7FA 0%, #F8E8F0 72%, #F1D9E5 100%);
+  }
+
+  .cxj-w-badge-{{ section.id }} {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 3;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1.5px solid var(--cxj-border);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cxj-w-dot-{{ section.id }} {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--cxj-critter);
+  }
+
+  .cxj-w-stage-{{ section.id }}[data-brand="owa"] .cxj-w-dot-{{ section.id }} {
+    background: var(--cxj-owa);
+  }
+
+  .cxj-w-stage-{{ section.id }} model-viewer {
+    width: 100%;
+    height: 480px;
+    --poster-color: transparent;
+  }
+
+  .cxj-w-hint-{{ section.id }} {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(24, 22, 26, 0.78);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .cxj-w-panel-{{ section.id }} {
+    padding: 36px 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+  }
+
+  .cxj-w-kicker-{{ section.id }} {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--cxj-owa);
+    margin: 0 0 6px;
+  }
+
+  .cxj-w-title-{{ section.id }} {
+    font-size: clamp(26px, 3vw, 34px);
+    line-height: 1.12;
+    font-weight: 900;
+    margin: 0 0 10px;
+    letter-spacing: -0.02em;
+  }
+
+  .cxj-w-desc-{{ section.id }} {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--cxj-muted);
+    margin: 0;
+  }
+
+  .cxj-w-group-label-{{ section.id }} {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cxj-muted);
+    margin: 0 0 10px;
+  }
+
+  .cxj-w-pills-{{ section.id }} {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .cxj-w-btn-{{ section.id }} {
+    appearance: none;
+    border: 2px solid var(--cxj-border);
+    background: var(--cxj-cream);
+    color: var(--cxj-ink);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 12px 14px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+    text-align: left;
+  }
+
+  .cxj-w-btn-{{ section.id }}:hover {
+    transform: translateY(-2px);
+  }
+
+  .cxj-w-btn-{{ section.id }}.is-active-critter {
+    background: var(--cxj-critter);
+    border-color: var(--cxj-critter);
+    color: #FFFFFF;
+  }
+
+  .cxj-w-btn-{{ section.id }}.is-active-owa {
+    background: var(--cxj-owa);
+    border-color: var(--cxj-owa);
+    color: #FFFFFF;
+  }
+
+  .cxj-w-btn-{{ section.id }}.is-active-neutral {
+    background: var(--cxj-ink);
+    border-color: var(--cxj-ink);
+    color: #FFFFFF;
+  }
+
+  .cxj-w-btn-sub-{{ section.id }} {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.8;
+    margin-top: 2px;
+  }
+
+  .cxj-w-cta-row-{{ section.id }} {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 6px;
+  }
+
+  .cxj-w-cta-{{ section.id }} {
+    flex: 1 1 180px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 14px 18px;
+    border-radius: 999px;
+    background: var(--cxj-critter);
+    color: #FFFFFF;
+    transition: transform 0.16s ease, filter 0.16s ease;
+  }
+
+  .cxj-w-cta-{{ section.id }}:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+  }
+
+  .cxj-w-reset-{{ section.id }} {
+    appearance: none;
+    border: 2px solid var(--cxj-border);
+    background: #FFFFFF;
+    color: var(--cxj-ink);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 12px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  @media (max-width: 860px) {
+    .cxj-w-shell-{{ section.id }} {
+      grid-template-columns: 1fr;
+    }
+    .cxj-w-stage-{{ section.id }} {
+      min-height: 400px;
+    }
+    .cxj-w-stage-{{ section.id }} model-viewer {
+      height: 360px;
+    }
+    .cxj-w-panel-{{ section.id }} {
+      padding: 26px 20px;
+    }
+  }
+</style>
+
+<section class="cxj-wardrobe-{{ section.id }}" id="mascot-wardrobe">
+  <div class="cxj-w-shell-{{ section.id }}">
+    <div class="cxj-w-stage-{{ section.id }}" id="cxjStage-{{ section.id }}" data-brand="critter">
+      <div class="cxj-w-badge-{{ section.id }}">
+        <span class="cxj-w-dot-{{ section.id }}"></span>
+        <span id="cxjBadgeText-{{ section.id }}">Critter • Shadow Black</span>
+      </div>
+
+      <model-viewer
+        id="cxjViewer-{{ section.id }}"
+        src=""
+        alt="Critter and Jenn interactive 3D mascot preview"
+        camera-controls
+        auto-rotate
+        auto-rotate-delay="1200"
+        rotation-per-second="18deg"
+        shadow-intensity="1"
+        shadow-softness="0.85"
+        exposure="1.05"
+        camera-orbit="0deg 84deg 3.6m"
+        camera-target="0m 0.9m 0m"
+        field-of-view="36deg"
+        min-camera-orbit="auto auto 1.8m"
+        max-camera-orbit="auto auto 5.5m"
+        interaction-prompt="none">
+      </model-viewer>
+
+      <div class="cxj-w-hint-{{ section.id }}">Drag to spin 360° • Scroll to zoom</div>
+    </div>
+
+    <div class="cxj-w-panel-{{ section.id }}">
+      <div>
+        <p class="cxj-w-kicker-{{ section.id }}">Interactive 3D Mascot Wardrobe</p>
+        <h2 class="cxj-w-title-{{ section.id }}">Spin Critter &amp; Jenn in 3D</h2>
+        <p class="cxj-w-desc-{{ section.id }}">
+          Preview our 3D mascots up close, toggle signature looks, and jump straight into each crew's latest hoodies, tees, and headwear.
+        </p>
+      </div>
+
+      <div>
+        <p class="cxj-w-group-label-{{ section.id }}">1. Choose Mascot</p>
+        <div class="cxj-w-pills-{{ section.id }}">
+          <button type="button" class="cxj-w-btn-{{ section.id }} is-active-critter" data-char="critter">
+            Critter
+            <span class="cxj-w-btn-sub-{{ section.id }}">Critter Crew</span>
+          </button>
+          <button type="button" class="cxj-w-btn-{{ section.id }}" data-char="jenn">
+            Jenn
+            <span class="cxj-w-btn-sub-{{ section.id }}">Owa Fam</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <p class="cxj-w-group-label-{{ section.id }}">2. Choose Outfit</p>
+        <div class="cxj-w-pills-{{ section.id }}">
+          <button type="button" class="cxj-w-btn-{{ section.id }} is-active-neutral" data-outfit="black">
+            Shadow Black
+            <span class="cxj-w-btn-sub-{{ section.id }}">Core Tactical Look</span>
+          </button>
+          <button type="button" class="cxj-w-btn-{{ section.id }}" data-outfit="crimson">
+            Crimson Edition
+            <span class="cxj-w-btn-sub-{{ section.id }}">Signature Red Accent</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="cxj-w-cta-row-{{ section.id }}">
+        <a id="cxjShopCta-{{ section.id }}" class="cxj-w-cta-{{ section.id }}" href="/collections/critter-crew">
+          Shop Critter Crew Merch &rarr;
+        </a>
+        <button type="button" id="cxjResetBtn-{{ section.id }}" class="cxj-w-reset-{{ section.id }}">
+          Reset View
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    // Pre-configured for your GitHub Pages repo (crittergames/critterxjenn-shop)
+    const ASSETS_BASE_URL = 'https://crittergames.github.io/critterxjenn-shop/assets/models';
+
+    // 2) Add future merch-wearing .glb models right here as you drop new outfits
+    const CATALOG = {
+      critter: {
+        brand: 'critter',
+        label: 'Critter',
+        ctaText: 'Shop Critter Crew Merch →',
+        ctaHref: '/collections/critter-crew',
+        ctaColor: '#C91320',
+        outfits: {
+          black: { label: 'Shadow Black', file: 'critter-black.glb' },
+          crimson: { label: 'Crimson Edition', file: 'critter-crimson.glb' }
+        }
+      },
+      jenn: {
+        brand: 'owa',
+        label: 'Jenn',
+        ctaText: 'Shop Owa Fam Merch →',
+        ctaHref: '/collections/owa-fam',
+        ctaColor: '#DE1C69',
+        outfits: {
+          black: { label: 'Shadow Black', file: 'jenn-black.glb' },
+          crimson: { label: 'Crimson Edition', file: 'jenn-crimson.glb' }
+        }
+      }
+    };
+
+    // Load Google <model-viewer> once
+    if (!customElements.get('model-viewer')) {
+      const s = document.createElement('script');
+      s.type = 'module';
+      s.src = 'https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js';
+      document.head.appendChild(s);
+    }
+
+    const root = document.querySelector('.cxj-wardrobe-{{ section.id }}');
+    const stage = document.getElementById('cxjStage-{{ section.id }}');
+    const viewer = document.getElementById('cxjViewer-{{ section.id }}');
+    const badge = document.getElementById('cxjBadgeText-{{ section.id }}');
+    const cta = document.getElementById('cxjShopCta-{{ section.id }}');
+    const resetBtn = document.getElementById('cxjResetBtn-{{ section.id }}');
+
+    let activeChar = 'critter';
+    let activeOutfit = 'black';
+
+    function render() {
+      const entry = CATALOG[activeChar];
+      const outfit = entry.outfits[activeOutfit];
+      stage.dataset.brand = entry.brand;
+      viewer.src = ASSETS_BASE_URL + '/' + outfit.file;
+      badge.textContent = entry.label + ' • ' + outfit.label;
+      cta.textContent = entry.ctaText;
+      cta.href = entry.ctaHref;
+      cta.style.background = entry.ctaColor;
+
+      root.querySelectorAll('[data-char]').forEach((btn) => {
+        btn.classList.remove('is-active-critter', 'is-active-owa');
+        if (btn.dataset.char === activeChar) {
+          btn.classList.add(activeChar === 'critter' ? 'is-active-critter' : 'is-active-owa');
+        }
+      });
+
+      root.querySelectorAll('[data-outfit]').forEach((btn) => {
+        btn.classList.toggle('is-active-neutral', btn.dataset.outfit === activeOutfit);
+      });
+    }
+
+    root.querySelectorAll('[data-char]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeChar = btn.dataset.char;
+        render();
+      });
+    });
+
+    root.querySelectorAll('[data-outfit]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeOutfit = btn.dataset.outfit;
+        render();
+      });
+    });
+
+    function applyCameraFrame() {
+      viewer.cameraOrbit = '0deg 84deg 3.6m';
+      viewer.cameraTarget = '0m 0.9m 0m';
+      viewer.fieldOfView = '36deg';
+      if (typeof viewer.jumpCameraToGoal === 'function') viewer.jumpCameraToGoal();
+    }
+    viewer.addEventListener('load', applyCameraFrame);
+    resetBtn.addEventListener('click', applyCameraFrame);
+
+    render();
+  })();
+</script>
