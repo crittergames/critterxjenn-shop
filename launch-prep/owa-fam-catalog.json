@@ -1,0 +1,224 @@
+{
+  "brand": "Owa Fam",
+  "store": {
+    "domain": "critterxjenn.shop",
+    "fourthwallAdminUrl": "https://admin.fourthwall.com/store/critterandjenn/",
+    "storeStatus": "Coming soon",
+    "newProductVisibility": "Public",
+    "preserveExistingProducts": [
+      "Owa Fam Classic Pink Tee"
+    ]
+  },
+  "palette": {
+    "primaryBerryPink": "#DE1C69",
+    "deepBerry": "#9B4366",
+    "softBlush": "#FDEBF3",
+    "warmCream": "#F3EDE2",
+    "stoneCream": "#EFE7DA",
+    "jetBlack": "#0D0C0C"
+  },
+  "printReadyAssets": {
+    "crestLogo3000w": {
+      "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-logo-print-3000w.png",
+      "dimensionsPx": [3000, 2782],
+      "dpi": 300,
+      "colorMode": "RGBA",
+      "marginsPx": { "left": 24, "top": 24, "right": 24, "bottom": 24 },
+      "sourceAuditNotes": "Cleaned 52,352 stray alpha=1..2 background dust pixels from original 2000x2000 logo, tight-trimmed to (290,304,1709,1618), premultiplied Lanczos upscaled to 3000px wide with zero white-box halo and 300 DPI metadata."
+    },
+    "starEmbroideryIcon": {
+      "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-star-embroidery.png",
+      "dimensionsPx": [1832, 1749],
+      "dpi": 300,
+      "colorMode": "RGBA",
+      "threadHex": "#DE1C69",
+      "marginsPx": { "left": 60, "top": 60, "right": 60, "bottom": 60 },
+      "sourceAuditNotes": "Single-color solid hot berry-pink (#DE1C69) geometric 5-point star matching owa-cap-lookbook.jpg, 4x supersampled with crisp embroidery-safe edges and zero gradients."
+    }
+  },
+  "lookbookGalleryAssets": {
+    "apparelLookbook": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\owa-fam-lookbook.jpg",
+    "capLookbook": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\owa-cap-lookbook.jpg"
+  },
+  "products": [
+    {
+      "id": "owa-fam-varsity-hoodie",
+      "title": "Owa Fam Varsity Hoodie",
+      "subtitle": "Heavyweight pullover fleece with bold Owa Fam berry-pink varsity crest",
+      "fourthwallProductType": "Heavyweight / Classic Pullover Hoodie (DTG / DTF Print)",
+      "priceUsd": 54.0,
+      "visibility": "Public",
+      "collections": [
+        "Owa Fam",
+        "Critter x Jenn Collab"
+      ],
+      "colorways": [
+        {
+          "name": "Warm Cream",
+          "fourthwallEquivalents": ["Bone", "Natural", "Sand", "Cream", "White"],
+          "hex": "#F3EDE2",
+          "default": true
+        },
+        {
+          "name": "Jet Black",
+          "fourthwallEquivalents": ["Black", "Jet Black"],
+          "hex": "#0D0C0C",
+          "default": false
+        }
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+      "printArtwork": {
+        "file": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-logo-print-3000w.png",
+        "method": "DTG / DTF Print",
+        "placement": "Front chest, centered (~10.5–11.5 in wide, ~3 in below collar seam)"
+      },
+      "galleryImages": [
+        "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\owa-fam-lookbook.jpg"
+      ],
+      "description": "Rep the Owa Fam in cozy varsity style. Built on a plush, heavyweight cotton-poly fleece blank with a structured double-lined hood and spacious kangaroo pocket, this pullover features our signature black, white, and hot berry-pink Owa Fam crest printed bold across the chest.\n\n• Soft brushed fleece interior for all-day stream & hangout comfort\n• High-definition front chest varsity crest print\n• Relaxed unisex fit (size up for an extra-cozy oversized look)\n• Rib-knit cuffs and hem that hold their shape wash after wash\n• Official Owa Fam & Critter × Jenn Collab launch release",
+      "careInstructions": "Machine wash cold inside-out on gentle cycle. Tumble dry low or hang dry. Do not iron directly over print."
+    },
+    {
+      "id": "owa-fam-cozy-crewneck",
+      "title": "Owa Fam Cozy Crewneck",
+      "subtitle": "Oversized warm fleece sweatshirt with signature Owa Fam varsity crest",
+      "fourthwallProductType": "Heavyweight / Classic Crewneck Sweatshirt (DTG / DTF Print)",
+      "priceUsd": 48.0,
+      "visibility": "Public",
+      "collections": [
+        "Owa Fam"
+      ],
+      "colorways": [
+        {
+          "name": "Warm Cream",
+          "fourthwallEquivalents": ["Sand", "Natural", "Bone", "Cream", "White"],
+          "hex": "#F3EDE2",
+          "default": true
+        },
+        {
+          "name": "Jet Black",
+          "fourthwallEquivalents": ["Black", "Jet Black"],
+          "hex": "#0D0C0C",
+          "default": false
+        }
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+      "printArtwork": {
+        "file": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-logo-print-3000w.png",
+        "method": "DTG / DTF Print",
+        "placement": "Front chest, centered (~10.5–11.5 in wide, ~2.5–3 in below rib collar)"
+      },
+      "galleryImages": [
+        "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\owa-fam-lookbook.jpg"
+      ],
+      "description": "Your new go-to comfy crewneck straight from Jenn's Owa Fam wardrobe. Crafted from ultra-soft mid-to-heavyweight fleece and topped with the full-color berry-pink Owa Fam varsity crest, it pairs effortlessly with joggers, denim, or stream-night loungewear.\n\n• Cozy brushed fleece interior with classic rib-knit crew neckline\n• Crisp front chest Owa Fam varsity crest graphic\n• Relaxed unisex drape — easy to layer or wear oversized\n• Double-needle stitching at collar, shoulders, and cuffs for lasting durability\n• Official Owa Fam collection staple",
+      "careInstructions": "Machine wash cold inside-out with like colors. Tumble dry low. Do not iron directly over print."
+    },
+    {
+      "id": "owa-fam-ribbed-knit-beanie",
+      "title": "Owa Fam Ribbed Knit Beanie",
+      "subtitle": "Snug cuffed knit beanie with embroidered Owa Fam front cuff emblem",
+      "fourthwallProductType": "Embroidered Cuffed Ribbed Knit Beanie",
+      "priceUsd": 24.0,
+      "visibility": "Public",
+      "collections": [
+        "Owa Fam"
+      ],
+      "colorways": [
+        {
+          "name": "Jet Black",
+          "fourthwallEquivalents": ["Black", "Jet Black"],
+          "hex": "#0D0C0C",
+          "default": true
+        },
+        {
+          "name": "Warm Cream / White",
+          "fourthwallEquivalents": ["Cream", "Natural", "Off-White", "White"],
+          "hex": "#F3EDE2",
+          "default": false
+        },
+        {
+          "name": "Berry / Soft Pink",
+          "fourthwallEquivalents": ["Pink", "Soft Pink", "Heather Pink", "Hot Pink"],
+          "hex": "#DE1C69",
+          "default": false,
+          "optionalIfAvailable": true
+        }
+      ],
+      "sizes": ["One Size"],
+      "printArtwork": {
+        "file": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-logo-print-3000w.png",
+        "fallbackEmbroideryFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-star-embroidery.png",
+        "method": "Direct Embroidery",
+        "placement": "Front cuff, centered (~2.0–2.5 in wide). Use owa-fam-logo-print-3000w.png first; if Fourthwall's embroidery validator flags fine outlines at cuff scale, swap cleanly to owa-fam-star-embroidery.png (#DE1C69 1-color star)."
+      },
+      "galleryImages": [],
+      "description": "Top off any Owa Fam fit with our soft, stretchy ribbed knit beanie. Designed with a classic fold-over cuff and detailed front embroidery, it keeps you warm through chilly mornings, late-night streams, and everyday errands.\n\n• Soft ribbed knit construction with comfortable stretch fit\n• Fold-over cuff showcasing crisp Owa Fam front embroidery\n• Lightweight warmth that stays cozy without overheating\n• One size fits most adults & teens\n• Official Owa Fam headwear drop",
+      "careInstructions": "Hand wash cold with mild soap and lay flat to dry."
+    },
+    {
+      "id": "owa-fam-star-dad-cap",
+      "title": "Owa Fam Star Dad Cap",
+      "subtitle": "Low-profile washed cotton twill dad cap with embroidered hot berry-pink star",
+      "fourthwallProductType": "Embroidered Dad Hat / Low-Profile Baseball Cap (Yupoong 6245CM or equivalent)",
+      "priceUsd": 26.0,
+      "visibility": "Public",
+      "collections": [
+        "Owa Fam"
+      ],
+      "colorways": [
+        {
+          "name": "Stone Cream",
+          "fourthwallEquivalents": ["Stone", "Khaki", "Cream", "Putty", "Sand"],
+          "hex": "#EFE7DA",
+          "default": true
+        },
+        {
+          "name": "Jet Black",
+          "fourthwallEquivalents": ["Black", "Jet Black"],
+          "hex": "#0D0C0C",
+          "default": false
+        }
+      ],
+      "sizes": ["One Size (Adjustable Strap)"],
+      "printArtwork": {
+        "file": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-star-embroidery.png",
+        "method": "Direct Embroidery (1-Color Thread: #DE1C69 Hot Berry Pink)",
+        "placement": "Front crown center (~2.0–2.2 in tall, matching owa-cap-lookbook.jpg)"
+      },
+      "galleryImages": [
+        "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\owa-cap-lookbook.jpg"
+      ],
+      "description": "Minimal, iconic, and pure Owa Fam energy. This relaxed, unstructured cotton twill dad cap features our signature hot berry-pink 5-point star embroidered cleanly on the front crown—subtle enough for daily wear, unmistakable to the fam.\n\n• 100% soft chino cotton twill, low-profile 6-panel crown\n• Raised single-color hot berry-pink (#DE1C69) 5-point star embroidery\n• Pre-curved visor with matching stitched eyelets\n• Adjustable strap with antique buckle for a custom fit\n• As seen on Jenn in the Owa Fam launch lookbook",
+      "careInstructions": "Spot clean with cold water and mild detergent. Air dry to preserve crown shape."
+    },
+    {
+      "id": "owa-fam-die-cut-sticker",
+      "title": "Owa Fam Die-Cut Sticker",
+      "subtitle": "Glossy weather-resistant kiss-cut vinyl Owa Fam varsity crest sticker",
+      "fourthwallProductType": "Kiss-Cut / Die-Cut Glossy Vinyl Sticker (3x3 in or 4x4 in)",
+      "priceUsd": 5.5,
+      "visibility": "Public",
+      "collections": [
+        "Owa Fam"
+      ],
+      "colorways": [
+        {
+          "name": "Glossy White Vinyl (Die-Cut Border)",
+          "fourthwallEquivalents": ["Glossy", "White", "Standard"],
+          "hex": "#FFFFFF",
+          "default": true
+        }
+      ],
+      "sizes": ["3\" × 3\" (or 4\" × 4\")"],
+      "printArtwork": {
+        "file": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\owa-fam\\owa-fam-logo-print-3000w.png",
+        "method": "Full-Color Glossy Vinyl Print + Kiss-Cut Contour",
+        "placement": "Centered full-bleed inside die-cut contour with automatic white vinyl kiss-cut border"
+      },
+      "galleryImages": [],
+      "description": "Bring Owa Fam energy to your laptop, water bottle, gaming rig, or phone case. Printed on thick, durable glossy vinyl with a clean kiss-cut border around the full berry-pink varsity crest, this sticker is made to stick strong and stay vibrant.\n\n• High-opacity, bubble-free glossy vinyl with crisp contour cut\n• Water-resistant and scratch-resistant finish for everyday gear\n• Vibrant high-resolution 300 DPI berry-pink & black crest print\n• Easy peel-and-stick backing — great solo pickup or cart add-on\n• Official Owa Fam merch collectible",
+      "careInstructions": "Clean and dry surface completely before applying. Press firmly from center outward."
+    }
+  ]
+}

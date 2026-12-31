@@ -1,103 +1,118 @@
 <!-- =========================================================================
-  CRITTER x JENN — FOURTHWALL CUSTOM CODE SECTION: 3D MASCOT WARDROBE
-  Where to paste: Fourthwall Dashboard -> Site design -> Layout -> Home ->
-  + Add page section -> Custom code
+  CRITTER x JENN — FOURTHWALL CUSTOM CODE SECTION: 3D MERCH FITTING ROOM
+  Dedicated to trying on ALL 12 products sold on critterxjenn.shop!
+  Paste into: Fourthwall -> Site design -> Layout -> Home -> Custom code
   ========================================================================= -->
 
 <style>
-  .cxj-wardrobe-{{ section.id }} {
+  .cxj-fit-{{ section.id }} {
     --cxj-cream: #FAF7F2;
     --cxj-card: #FFFFFF;
     --cxj-ink: #18161A;
     --cxj-muted: #5F5A63;
     --cxj-critter: #C91320;
-    --cxj-critter-deep: #69070D;
     --cxj-owa: #DE1C69;
-    --cxj-owa-deep: #9B4366;
     --cxj-border: rgba(24, 22, 26, 0.10);
-
     background: var(--cxj-cream);
     color: var(--cxj-ink);
     padding: 56px 20px;
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
-
-  .cxj-wardrobe-{{ section.id }} * {
-    box-sizing: border-box;
-  }
-
-  .cxj-w-shell-{{ section.id }} {
-    max-width: 1140px;
+  .cxj-fit-{{ section.id }} * { box-sizing: border-box; }
+  .cxj-f-shell-{{ section.id }} {
+    max-width: 1160px;
     margin: 0 auto;
     background: var(--cxj-card);
     border: 2px solid var(--cxj-border);
-    border-radius: 28px;
-    box-shadow: 0 20px 50px rgba(24, 22, 26, 0.07);
+    border-radius: 30px;
+    box-shadow: 0 22px 54px rgba(24, 22, 26, 0.08);
     overflow: hidden;
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: 1.12fr 0.88fr;
   }
-
-  .cxj-w-stage-{{ section.id }} {
+  .cxj-f-stage-{{ section.id }} {
     position: relative;
-    min-height: 520px;
-    background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F4EFE7 75%, #EAE2D6 100%);
+    min-height: 550px;
+    background: radial-gradient(circle at 50% 42%, #FFF9F9 0%, #F7EAEB 72%, #EEDADB 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     padding: 18px;
+    transition: background 0.28s ease;
   }
-
-  .cxj-w-stage-{{ section.id }}[data-brand="critter"] {
-    background: radial-gradient(circle at 50% 40%, #FFF8F8 0%, #F7EAEB 72%, #EEDADB 100%);
+  .cxj-f-stage-{{ section.id }}[data-brand="owa"] {
+    background: radial-gradient(circle at 50% 42%, #FFF8FB 0%, #F8E8F0 72%, #F1D9E5 100%);
   }
-
-  .cxj-w-stage-{{ section.id }}[data-brand="owa"] {
-    background: radial-gradient(circle at 50% 40%, #FFF7FA 0%, #F8E8F0 72%, #F1D9E5 100%);
-  }
-
-  .cxj-w-badge-{{ section.id }} {
+  .cxj-f-badge-{{ section.id }} {
     position: absolute;
     top: 18px;
     left: 18px;
-    z-index: 3;
-    background: rgba(255, 255, 255, 0.92);
+    z-index: 4;
+    background: rgba(255, 255, 255, 0.95);
     border: 1.5px solid var(--cxj-border);
     padding: 7px 14px;
     border-radius: 999px;
     font-size: 12px;
     font-weight: 800;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
   }
-
-  .cxj-w-dot-{{ section.id }} {
+  .cxj-f-dot-{{ section.id }} {
     width: 9px;
     height: 9px;
     border-radius: 50%;
     background: var(--cxj-critter);
   }
-
-  .cxj-w-stage-{{ section.id }}[data-brand="owa"] .cxj-w-dot-{{ section.id }} {
+  .cxj-f-stage-{{ section.id }}[data-brand="owa"] .cxj-f-dot-{{ section.id }} {
     background: var(--cxj-owa);
   }
-
-  .cxj-w-stage-{{ section.id }} model-viewer {
+  .cxj-f-stage-{{ section.id }} model-viewer {
     width: 100%;
-    height: 480px;
+    height: 500px;
     --poster-color: transparent;
   }
-
-  .cxj-w-hint-{{ section.id }} {
+  .cxj-f-sticker-stage-{{ section.id }} {
+    display: none;
+    width: 100%;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    perspective: 900px;
+  }
+  .cxj-f-sticker-stage-{{ section.id }}.is-open {
+    display: flex;
+  }
+  .cxj-f-sticker-card-{{ section.id }} {
+    width: 280px;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: cxjSpin-{{ section.id }} 7s ease-in-out infinite;
+    transform-style: preserve-3d;
+  }
+  .cxj-f-sticker-card-{{ section.id }} img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 6px #FFFFFF) drop-shadow(0 0 10px #FFFFFF) drop-shadow(0 18px 28px rgba(24, 22, 26, 0.24));
+  }
+  @keyframes cxjSpin-{{ section.id }} {
+    0% { transform: rotateY(-24deg) rotateX(6deg) translateY(0px); }
+    50% { transform: rotateY(24deg) rotateX(-5deg) translateY(-10px); }
+    100% { transform: rotateY(-24deg) rotateX(6deg) translateY(0px); }
+  }
+  .cxj-f-hint-{{ section.id }} {
     position: absolute;
     bottom: 16px;
     left: 50%;
     transform: translateX(-50%);
-    background: rgba(24, 22, 26, 0.78);
+    background: rgba(24, 22, 26, 0.82);
     color: #FFFFFF;
     font-size: 12px;
     font-weight: 600;
@@ -106,16 +121,14 @@
     pointer-events: none;
     white-space: nowrap;
   }
-
-  .cxj-w-panel-{{ section.id }} {
-    padding: 36px 34px;
+  .cxj-f-panel-{{ section.id }} {
+    padding: 34px 32px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 22px;
+    gap: 18px;
   }
-
-  .cxj-w-kicker-{{ section.id }} {
+  .cxj-f-kicker-{{ section.id }} {
     font-size: 12px;
     font-weight: 800;
     text-transform: uppercase;
@@ -123,210 +136,192 @@
     color: var(--cxj-owa);
     margin: 0 0 6px;
   }
-
-  .cxj-w-title-{{ section.id }} {
+  .cxj-f-title-{{ section.id }} {
     font-size: clamp(26px, 3vw, 34px);
-    line-height: 1.12;
+    line-height: 1.1;
     font-weight: 900;
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     letter-spacing: -0.02em;
   }
-
-  .cxj-w-desc-{{ section.id }} {
-    font-size: 15px;
-    line-height: 1.55;
+  .cxj-f-desc-{{ section.id }} {
+    font-size: 14px;
+    line-height: 1.5;
     color: var(--cxj-muted);
     margin: 0;
   }
-
-  .cxj-w-group-label-{{ section.id }} {
-    font-size: 12px;
+  .cxj-f-label-{{ section.id }} {
+    font-size: 11px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.09em;
     color: var(--cxj-muted);
-    margin: 0 0 10px;
+    margin: 0 0 8px;
   }
-
-  .cxj-w-pills-{{ section.id }} {
+  .cxj-f-grid-{{ section.id }} {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 9px;
   }
-
-  .cxj-w-btn-{{ section.id }} {
+  .cxj-f-btn-{{ section.id }} {
     appearance: none;
     border: 2px solid var(--cxj-border);
     background: var(--cxj-cream);
     color: var(--cxj-ink);
     font-weight: 800;
-    font-size: 14px;
-    padding: 12px 14px;
-    border-radius: 16px;
+    font-size: 13px;
+    padding: 11px 13px;
+    border-radius: 15px;
     cursor: pointer;
-    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
     text-align: left;
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
   }
-
-  .cxj-w-btn-{{ section.id }}:hover {
-    transform: translateY(-2px);
-  }
-
-  .cxj-w-btn-{{ section.id }}.is-active-critter {
-    background: var(--cxj-critter);
-    border-color: var(--cxj-critter);
-    color: #FFFFFF;
-  }
-
-  .cxj-w-btn-{{ section.id }}.is-active-owa {
-    background: var(--cxj-owa);
-    border-color: var(--cxj-owa);
-    color: #FFFFFF;
-  }
-
-  .cxj-w-btn-{{ section.id }}.is-active-neutral {
-    background: var(--cxj-ink);
-    border-color: var(--cxj-ink);
-    color: #FFFFFF;
-  }
-
-  .cxj-w-btn-sub-{{ section.id }} {
+  .cxj-f-btn-{{ section.id }}:hover { transform: translateY(-2px); }
+  .cxj-f-btn-{{ section.id }} small {
     display: block;
     font-size: 11px;
     font-weight: 600;
-    opacity: 0.8;
+    opacity: 0.82;
     margin-top: 2px;
   }
+  .cxj-f-btn-{{ section.id }}.is-critter { background: var(--cxj-critter); border-color: var(--cxj-critter); color: #FFFFFF; }
+  .cxj-f-btn-{{ section.id }}.is-owa { background: var(--cxj-owa); border-color: var(--cxj-owa); color: #FFFFFF; }
+  .cxj-f-btn-{{ section.id }}.is-dark { background: var(--cxj-ink); border-color: var(--cxj-ink); color: #FFFFFF; }
 
-  .cxj-w-cta-row-{{ section.id }} {
+  .cxj-f-shop-box-{{ section.id }} {
+    background: var(--cxj-cream);
+    border: 1.5px solid var(--cxj-border);
+    border-radius: 18px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .cxj-f-shop-links-{{ section.id }} {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
-    padding-top: 6px;
+    gap: 8px;
   }
-
-  .cxj-w-cta-{{ section.id }} {
-    flex: 1 1 180px;
+  .cxj-f-cta-{{ section.id }} {
+    flex: 1 1 150px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     text-decoration: none;
     font-weight: 800;
-    font-size: 14px;
-    padding: 14px 18px;
+    font-size: 13px;
+    padding: 12px 15px;
     border-radius: 999px;
     background: var(--cxj-critter);
     color: #FFFFFF;
-    transition: transform 0.16s ease, filter 0.16s ease;
+    transition: transform 0.15s ease, filter 0.15s ease;
   }
-
-  .cxj-w-cta-{{ section.id }}:hover {
-    transform: translateY(-2px);
-    filter: brightness(1.06);
+  .cxj-f-cta-{{ section.id }}:hover { transform: translateY(-1px); filter: brightness(1.06); }
+  .cxj-f-cta-alt-{{ section.id }} {
+    background: var(--cxj-ink);
   }
-
-  .cxj-w-reset-{{ section.id }} {
+  .cxj-f-foot-row-{{ section.id }} {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .cxj-f-reset-{{ section.id }} {
     appearance: none;
-    border: 2px solid var(--cxj-border);
+    border: 1.5px solid var(--cxj-border);
     background: #FFFFFF;
     color: var(--cxj-ink);
     font-weight: 700;
-    font-size: 13px;
-    padding: 12px 16px;
+    font-size: 12px;
+    padding: 8px 14px;
     border-radius: 999px;
     cursor: pointer;
   }
+  .cxj-f-col-link-{{ section.id }} {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cxj-muted);
+    text-decoration: none;
+  }
+  .cxj-f-col-link-{{ section.id }}:hover { color: var(--cxj-ink); }
 
-  @media (max-width: 860px) {
-    .cxj-w-shell-{{ section.id }} {
-      grid-template-columns: 1fr;
-    }
-    .cxj-w-stage-{{ section.id }} {
-      min-height: 400px;
-    }
-    .cxj-w-stage-{{ section.id }} model-viewer {
-      height: 360px;
-    }
-    .cxj-w-panel-{{ section.id }} {
-      padding: 26px 20px;
-    }
+  @media (max-width: 880px) {
+    .cxj-f-shell-{{ section.id }} { grid-template-columns: 1fr; }
+    .cxj-f-stage-{{ section.id }} { min-height: 410px; }
+    .cxj-f-stage-{{ section.id }} model-viewer,
+    .cxj-f-sticker-stage-{{ section.id }} { height: 370px; }
+    .cxj-f-panel-{{ section.id }} { padding: 24px 20px; }
   }
 </style>
 
-<section class="cxj-wardrobe-{{ section.id }}" id="mascot-wardrobe">
-  <div class="cxj-w-shell-{{ section.id }}">
-    <div class="cxj-w-stage-{{ section.id }}" id="cxjStage-{{ section.id }}" data-brand="critter">
-      <div class="cxj-w-badge-{{ section.id }}">
-        <span class="cxj-w-dot-{{ section.id }}"></span>
-        <span id="cxjBadgeText-{{ section.id }}">Critter • Shadow Black</span>
+<section class="cxj-fit-{{ section.id }}" id="merch-fitting-room">
+  <div class="cxj-f-shell-{{ section.id }}">
+    <div class="cxj-f-stage-{{ section.id }}" id="cxjStage-{{ section.id }}" data-brand="critter">
+      <div class="cxj-f-badge-{{ section.id }}">
+        <span class="cxj-f-dot-{{ section.id }}"></span>
+        <span id="cxjBadge-{{ section.id }}">Critter • Shield Hoodie</span>
       </div>
 
       <model-viewer
         id="cxjViewer-{{ section.id }}"
         src=""
-        alt="Critter and Jenn interactive 3D mascot preview"
+        alt="Critter and Jenn interactive 3D merch try-on"
         camera-controls
         auto-rotate
-        auto-rotate-delay="1200"
+        auto-rotate-delay="1000"
         rotation-per-second="18deg"
         shadow-intensity="1"
         shadow-softness="0.85"
         exposure="1.05"
-        camera-orbit="0deg 84deg 3.6m"
-        camera-target="0m 0.9m 0m"
+        camera-orbit="0deg 85deg 3.65m"
+        camera-target="0m 0m 0m"
         field-of-view="36deg"
-        min-camera-orbit="auto auto 1.8m"
-        max-camera-orbit="auto auto 5.5m"
+        min-camera-orbit="auto auto 1.9m"
+        max-camera-orbit="auto auto 5.2m"
         interaction-prompt="none">
       </model-viewer>
 
-      <div class="cxj-w-hint-{{ section.id }}">Drag to spin 360° • Scroll to zoom</div>
+      <div class="cxj-f-sticker-stage-{{ section.id }}" id="cxjStickerStage-{{ section.id }}">
+        <div class="cxj-f-sticker-card-{{ section.id }}">
+          <img id="cxjStickerImg-{{ section.id }}" src="" alt="Die-cut vinyl sticker 3D preview" />
+        </div>
+      </div>
+
+      <div class="cxj-f-hint-{{ section.id }}" id="cxjHint-{{ section.id }}">Drag to spin 360° • Scroll to zoom</div>
     </div>
 
-    <div class="cxj-w-panel-{{ section.id }}">
+    <div class="cxj-f-panel-{{ section.id }}">
       <div>
-        <p class="cxj-w-kicker-{{ section.id }}">Interactive 3D Mascot Wardrobe</p>
-        <h2 class="cxj-w-title-{{ section.id }}">Spin Critter &amp; Jenn in 3D</h2>
-        <p class="cxj-w-desc-{{ section.id }}">
-          Preview our 3D mascots up close, toggle signature looks, and jump straight into each crew's latest hoodies, tees, and headwear.
-        </p>
+        <p class="cxj-f-kicker-{{ section.id }}">Interactive 3D Merch Fitting Room</p>
+        <h2 class="cxj-f-title-{{ section.id }}">Try On Our Merch in 3D</h2>
+        <p class="cxj-f-desc-{{ section.id }}">Pick Critter or Jenn, tap any outfit from our live drop to preview it head-to-toe in 360°, and shop the exact pieces right below.</p>
       </div>
 
       <div>
-        <p class="cxj-w-group-label-{{ section.id }}">1. Choose Mascot</p>
-        <div class="cxj-w-pills-{{ section.id }}">
-          <button type="button" class="cxj-w-btn-{{ section.id }} is-active-critter" data-char="critter">
+        <p class="cxj-f-label-{{ section.id }}">1. Choose Your Crew</p>
+        <div class="cxj-f-grid-{{ section.id }}">
+          <button type="button" class="cxj-f-btn-{{ section.id }} is-critter" data-char="critter">
             Critter
-            <span class="cxj-w-btn-sub-{{ section.id }}">Critter Crew</span>
+            <small>Critter Crew (6 Items)</small>
           </button>
-          <button type="button" class="cxj-w-btn-{{ section.id }}" data-char="jenn">
+          <button type="button" class="cxj-f-btn-{{ section.id }}" data-char="jenn">
             Jenn
-            <span class="cxj-w-btn-sub-{{ section.id }}">Owa Fam</span>
+            <small>Owa Fam (6 Items)</small>
           </button>
         </div>
       </div>
 
       <div>
-        <p class="cxj-w-group-label-{{ section.id }}">2. Choose Outfit</p>
-        <div class="cxj-w-pills-{{ section.id }}">
-          <button type="button" class="cxj-w-btn-{{ section.id }} is-active-neutral" data-outfit="black">
-            Shadow Black
-            <span class="cxj-w-btn-sub-{{ section.id }}">Core Tactical Look</span>
-          </button>
-          <button type="button" class="cxj-w-btn-{{ section.id }}" data-outfit="crimson">
-            Crimson Edition
-            <span class="cxj-w-btn-sub-{{ section.id }}">Signature Red Accent</span>
-          </button>
-        </div>
+        <p class="cxj-f-label-{{ section.id }}">2. Pick Merch to Try On</p>
+        <div class="cxj-f-grid-{{ section.id }}" id="cxjOutfitGrid-{{ section.id }}"></div>
       </div>
 
-      <div class="cxj-w-cta-row-{{ section.id }}">
-        <a id="cxjShopCta-{{ section.id }}" class="cxj-w-cta-{{ section.id }}" href="/collections/critter-crew">
-          Shop Critter Crew Merch &rarr;
-        </a>
-        <button type="button" id="cxjResetBtn-{{ section.id }}" class="cxj-w-reset-{{ section.id }}">
-          Reset View
-        </button>
+      <div class="cxj-f-shop-box-{{ section.id }}">
+        <p class="cxj-f-label-{{ section.id }}" style="margin:0;">Wearing Right Now — Shop This Look</p>
+        <div class="cxj-f-shop-links-{{ section.id }}" id="cxjShopLinks-{{ section.id }}"></div>
+        <div class="cxj-f-foot-row-{{ section.id }}">
+          <button type="button" class="cxj-f-reset-{{ section.id }}" id="cxjReset-{{ section.id }}">Reset 3D View</button>
+          <a class="cxj-f-col-link-{{ section.id }}" id="cxjColLink-{{ section.id }}" href="/collections/critter-crew">Browse All Critter Crew →</a>
+        </div>
       </div>
     </div>
   </div>
@@ -334,36 +329,113 @@
 
 <script>
   (function () {
-    // Pre-configured for your GitHub Pages repo (crittergames/critterxjenn-shop)
-    const ASSETS_BASE_URL = 'https://crittergames.github.io/critterxjenn-shop/assets/models';
+    const ASSETS = 'https://crittergames.github.io/critterxjenn-shop/assets';
 
-    // 2) Add future merch-wearing .glb models right here as you drop new outfits
-    const CATALOG = {
+    const WARDROBE = {
       critter: {
         brand: 'critter',
-        label: 'Critter',
-        ctaText: 'Shop Critter Crew Merch →',
-        ctaHref: '/collections/critter-crew',
-        ctaColor: '#C91320',
-        outfits: {
-          black: { label: 'Shadow Black', file: 'critter-black.glb' },
-          crimson: { label: 'Crimson Edition', file: 'critter-crimson.glb' }
-        }
+        color: '#C91320',
+        name: 'Critter',
+        collectionHref: '/collections/critter-crew',
+        collectionText: 'Browse All Critter Crew →',
+        outfits: [
+          {
+            id: 'hoodie',
+            title: 'Shield Hoodie',
+            sub: 'Heavyweight • $54',
+            type: 'glb',
+            src: ASSETS + '/models/critter-hoodie.glb',
+            links: [
+              { label: 'Shop Shield Hoodie ($54) →', href: '/products/critter-crew-shield-hoodie' }
+            ]
+          },
+          {
+            id: 'crewneck-beanie',
+            title: 'Crewneck + Beanie',
+            sub: '$48 • $24',
+            type: 'glb',
+            src: ASSETS + '/models/critter-crewneck-beanie.glb',
+            links: [
+              { label: 'Shop Crewneck ($48)', href: '/products/critter-crew-cozy-crewneck' },
+              { label: 'Shop Beanie ($24)', href: '/products/critter-crew-claw-patch-beanie' }
+            ]
+          },
+          {
+            id: 'tee-cap',
+            title: 'Black Tee + Dad Cap',
+            sub: '$30 • $26',
+            type: 'glb',
+            src: ASSETS + '/models/critter-tee-cap.glb',
+            links: [
+              { label: 'Shop Black Tee ($30)', href: '/products/critter-crew-classic-black-tee' },
+              { label: 'Shop Dad Cap ($26)', href: '/products/critter-crew-classic-dad-cap' }
+            ]
+          },
+          {
+            id: 'sticker',
+            title: 'Die-Cut Sticker',
+            sub: 'Glossy Vinyl • $6',
+            type: 'sticker',
+            src: ASSETS + '/print-ready/critter-crew/critter-crew-logo-3000w.png',
+            links: [
+              { label: 'Shop Die-Cut Sticker ($6) →', href: '/products/critter-crew-die-cut-sticker' }
+            ]
+          }
+        ]
       },
       jenn: {
         brand: 'owa',
-        label: 'Jenn',
-        ctaText: 'Shop Owa Fam Merch →',
-        ctaHref: '/collections/owa-fam',
-        ctaColor: '#DE1C69',
-        outfits: {
-          black: { label: 'Shadow Black', file: 'jenn-black.glb' },
-          crimson: { label: 'Crimson Edition', file: 'jenn-crimson.glb' }
-        }
+        color: '#DE1C69',
+        name: 'Jenn',
+        collectionHref: '/collections/owa-fam',
+        collectionText: 'Browse All Owa Fam →',
+        outfits: [
+          {
+            id: 'hoodie',
+            title: 'Varsity Hoodie',
+            sub: 'Heavyweight • $54',
+            type: 'glb',
+            src: ASSETS + '/models/jenn-hoodie.glb',
+            links: [
+              { label: 'Shop Varsity Hoodie ($54) →', href: '/products/owa-fam-varsity-hoodie' }
+            ]
+          },
+          {
+            id: 'crewneck-beanie',
+            title: 'Crewneck + Beanie',
+            sub: '$48 • $24',
+            type: 'glb',
+            src: ASSETS + '/models/jenn-crewneck-beanie.glb',
+            links: [
+              { label: 'Shop Crewneck ($48)', href: '/products/owa-fam-cozy-crewneck' },
+              { label: 'Shop Beanie ($24)', href: '/products/owa-fam-ribbed-knit-beanie' }
+            ]
+          },
+          {
+            id: 'tee-cap',
+            title: 'Pink Tee + Star Cap',
+            sub: '$30 • $26',
+            type: 'glb',
+            src: ASSETS + '/models/jenn-tee-cap.glb',
+            links: [
+              { label: 'Shop Pink Tee ($30)', href: '/products/owa-fam-classic-pink-tee' },
+              { label: 'Shop Star Cap ($26)', href: '/products/owa-fam-star-dad-cap' }
+            ]
+          },
+          {
+            id: 'sticker',
+            title: 'Die-Cut Sticker',
+            sub: 'Glossy Vinyl • $6',
+            type: 'sticker',
+            src: ASSETS + '/print-ready/owa-fam/owa-fam-logo-print-3000w.png',
+            links: [
+              { label: 'Shop Die-Cut Sticker ($6) →', href: '/products/owa-fam-die-cut-sticker' }
+            ]
+          }
+        ]
       }
     };
 
-    // Load Google <model-viewer> once
     if (!customElements.get('model-viewer')) {
       const s = document.createElement('script');
       s.type = 'module';
@@ -371,35 +443,80 @@
       document.head.appendChild(s);
     }
 
-    const root = document.querySelector('.cxj-wardrobe-{{ section.id }}');
+    const root = document.querySelector('.cxj-fit-{{ section.id }}');
     const stage = document.getElementById('cxjStage-{{ section.id }}');
     const viewer = document.getElementById('cxjViewer-{{ section.id }}');
-    const badge = document.getElementById('cxjBadgeText-{{ section.id }}');
-    const cta = document.getElementById('cxjShopCta-{{ section.id }}');
-    const resetBtn = document.getElementById('cxjResetBtn-{{ section.id }}');
+    const stickerStage = document.getElementById('cxjStickerStage-{{ section.id }}');
+    const stickerImg = document.getElementById('cxjStickerImg-{{ section.id }}');
+    const badge = document.getElementById('cxjBadge-{{ section.id }}');
+    const hint = document.getElementById('cxjHint-{{ section.id }}');
+    const outfitGrid = document.getElementById('cxjOutfitGrid-{{ section.id }}');
+    const shopLinks = document.getElementById('cxjShopLinks-{{ section.id }}');
+    const colLink = document.getElementById('cxjColLink-{{ section.id }}');
+    const resetBtn = document.getElementById('cxjReset-{{ section.id }}');
 
     let activeChar = 'critter';
-    let activeOutfit = 'black';
+    let activeOutfitId = 'hoodie';
+
+    function applyCameraFrame() {
+      viewer.cameraOrbit = '0deg 85deg 3.65m';
+      viewer.cameraTarget = '0m 0m 0m';
+      viewer.fieldOfView = '36deg';
+      if (typeof viewer.jumpCameraToGoal === 'function') viewer.jumpCameraToGoal();
+    }
 
     function render() {
-      const entry = CATALOG[activeChar];
-      const outfit = entry.outfits[activeOutfit];
-      stage.dataset.brand = entry.brand;
-      viewer.src = ASSETS_BASE_URL + '/' + outfit.file;
-      badge.textContent = entry.label + ' • ' + outfit.label;
-      cta.textContent = entry.ctaText;
-      cta.href = entry.ctaHref;
-      cta.style.background = entry.ctaColor;
+      const crew = WARDROBE[activeChar];
+      const outfit = crew.outfits.find((o) => o.id === activeOutfitId) || crew.outfits[0];
+      activeOutfitId = outfit.id;
+
+      stage.dataset.brand = crew.brand;
+      badge.textContent = crew.name + ' • ' + outfit.title;
+      colLink.href = crew.collectionHref;
+      colLink.textContent = crew.collectionText;
 
       root.querySelectorAll('[data-char]').forEach((btn) => {
-        btn.classList.remove('is-active-critter', 'is-active-owa');
+        btn.classList.remove('is-critter', 'is-owa');
         if (btn.dataset.char === activeChar) {
-          btn.classList.add(activeChar === 'critter' ? 'is-active-critter' : 'is-active-owa');
+          btn.classList.add(activeChar === 'critter' ? 'is-critter' : 'is-owa');
         }
       });
 
-      root.querySelectorAll('[data-outfit]').forEach((btn) => {
-        btn.classList.toggle('is-active-neutral', btn.dataset.outfit === activeOutfit);
+      outfitGrid.innerHTML = '';
+      crew.outfits.forEach((item) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'cxj-f-btn-{{ section.id }}' + (item.id === activeOutfitId ? ' is-dark' : '');
+        b.innerHTML = item.title + '<small>' + item.sub + '</small>';
+        b.addEventListener('click', () => {
+          activeOutfitId = item.id;
+          render();
+        });
+        outfitGrid.appendChild(b);
+      });
+
+      if (outfit.type === 'sticker') {
+        viewer.style.display = 'none';
+        stickerStage.classList.add('is-open');
+        stickerImg.src = outfit.src;
+        hint.textContent = 'Glossy weatherproof vinyl die-cut sticker';
+        resetBtn.style.visibility = 'hidden';
+      } else {
+        stickerStage.classList.remove('is-open');
+        viewer.style.display = 'block';
+        if (viewer.src !== outfit.src) viewer.src = outfit.src;
+        hint.textContent = 'Drag to spin 360° • Scroll to zoom';
+        resetBtn.style.visibility = 'visible';
+      }
+
+      shopLinks.innerHTML = '';
+      outfit.links.forEach((lnk, idx) => {
+        const a = document.createElement('a');
+        a.className = 'cxj-f-cta-{{ section.id }}' + (idx > 0 ? ' cxj-f-cta-alt-{{ section.id }}' : '');
+        a.href = lnk.href;
+        a.textContent = lnk.label;
+        if (idx === 0) a.style.background = crew.color;
+        shopLinks.appendChild(a);
       });
     }
 
@@ -410,22 +527,8 @@
       });
     });
 
-    root.querySelectorAll('[data-outfit]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeOutfit = btn.dataset.outfit;
-        render();
-      });
-    });
-
-    function applyCameraFrame() {
-      viewer.cameraOrbit = '0deg 84deg 3.6m';
-      viewer.cameraTarget = '0m 0.9m 0m';
-      viewer.fieldOfView = '36deg';
-      if (typeof viewer.jumpCameraToGoal === 'function') viewer.jumpCameraToGoal();
-    }
     viewer.addEventListener('load', applyCameraFrame);
     resetBtn.addEventListener('click', applyCameraFrame);
-
     render();
   })();
 </script>

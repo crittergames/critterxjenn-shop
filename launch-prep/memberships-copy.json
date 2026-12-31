@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0.0",
+  "store": {
+    "name": "Critter × Jenn",
+    "domain": "critterxjenn.shop",
+    "adminUrl": "https://admin.fourthwall.com/store/critterandjenn/",
+    "supportEmail": "support@critterxjenn.shop",
+    "communities": [
+      "Critter Crew",
+      "Owa Fam"
+    ],
+    "aesthetic": "Cozy & Playful Pop",
+    "brandColors": {
+      "warmCream": "#FAF7F2",
+      "ink": "#18161A",
+      "critterCrimson": "#C91320",
+      "critterDeep": "#69070D",
+      "owaBerryPink": "#DE1C69",
+      "owaDeep": "#9B4366"
+    }
+  },
+  "landingPage": {
+    "clubName": "Critter × Jenn Club",
+    "kicker": "Unified Fan Club • Critter Crew & Owa Fam",
+    "headline": "Join the Critter × Jenn Club",
+    "subheadline": "Two crews, one cozy home. Unlock 24-hour early merch drop access, permanent member discounts across every Critter Crew & Owa Fam release, synced Discord roles, behind-the-scenes posts, and votes on future colorways & 3D mascot outfits.",
+    "shortPitch": "One unified membership for both Critter Crew & Owa Fam—get permanent merch savings, early drop access, exclusive posts, and Discord perks.",
+    "recommendedHeroAsset": "assets/banners/hero-banner.jpg",
+    "recommendedSecondaryAssets": [
+      "assets/banners/collab-drop.jpg",
+      "assets/banners/duo-tees-lookbook.jpg"
+    ],
+    "whyJoinHighlights": [
+      "Works across BOTH Critter Crew and Owa Fam drops—never pay for two separate clubs.",
+      "Automatic permanent merch discount (10% or 15% off) every time you shop logged in at critterxjenn.shop.",
+      "24-hour early drop links so you never miss limited hoodies, crewnecks, or headwear.",
+      "Instant Discord role sync plus polls that directly shape upcoming colorways and 3D mascot outfits."
+    ],
+    "faq": [
+      {
+        "question": "Does one membership cover both Critter Crew and Owa Fam?",
+        "answer": "Yes! Critter × Jenn Club is a single unified fan club covering every Critter Crew, Owa Fam, and joint Critter × Jenn release."
+      },
+      {
+        "question": "How does my permanent merch discount work?",
+        "answer": "Just sign in with your member email on critterxjenn.shop and your 10% (Supporter) or 15% (All-Access VIP) member discount applies automatically at checkout on all merch."
+      },
+      {
+        "question": "How do I claim my Discord role?",
+        "answer": "Connect your Discord account in your Fourthwall member settings after joining—your Supporter or All-Access VIP role syncs automatically."
+      },
+      {
+        "question": "Can I switch tiers or cancel anytime?",
+        "answer": "Yep! You can upgrade, downgrade, or cancel anytime directly from your Fourthwall account with zero hassle."
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "crew-and-fam-supporter",
+      "order": 1,
+      "badge": "Tier 1 • Core Club",
+      "recommended": false,
+      "name": "Crew & Fam Supporter",
+      "priceMonthlyUsd": 5,
+      "currency": "USD",
+      "billingInterval": "monthly",
+      "memberMerchDiscountPercent": 10,
+      "discountConfigNote": "Enable Fourthwall's built-in Member Merch Discount on this tier set to 10% off all products (auto-applied when logged in).",
+      "shortDescription": "The core fan club for both Critter Crew & Owa Fam! Enjoy 24-hour early access to every merch drop, a permanent 10% member discount on all merch, exclusive posts, polls & wallpapers, and your synced Discord supporter role.",
+      "perks": [
+        "24-hour early access to Critter Crew & Owa Fam merch drops",
+        "10% permanent member discount on all merch",
+        "Exclusive member-only posts, polls & wallpapers",
+        "Discord supporter role & badge"
+      ],
+      "ctaLabel": "Join Crew & Fam Supporter",
+      "discordRole": {
+        "name": "Crew & Fam Supporter",
+        "styledName": "❤️ Crew & Fam Supporter",
+        "colorHex": "#C91320",
+        "channels": [
+          "#crew-fam-lounge",
+          "#early-drop-links",
+          "#member-wallpapers"
+        ]
+      },
+      "welcomeEmailOrConfirmationNote": "Welcome to Crew & Fam Supporter! Your permanent 10% merch discount is active whenever you're logged into critterxjenn.shop. Link your Discord in your member profile to grab your Supporter role & badge, and check the pinned Welcome Post for your first wallpaper pack!"
+    },
+    {
+      "id": "all-access-vip",
+      "order": 2,
+      "badge": "Tier 2 • Most Popular",
+      "recommended": true,
+      "name": "All-Access VIP",
+      "priceMonthlyUsd": 12,
+      "currency": "USD",
+      "billingInterval": "monthly",
+      "memberMerchDiscountPercent": 15,
+      "discountConfigNote": "Enable Fourthwall's built-in Member Merch Discount on this tier set to 15% off all products (auto-applied when logged in).",
+      "shortDescription": "Go all-in with Critter & Jenn! Get everything in Crew & Fam Supporter plus a permanent 15% off all merch, voting power on upcoming colorways & 3D mascot outfits, monthly BTS vlogs, bonus Q&A streams, priority shoutouts, and VIP Discord lounge access.",
+      "perks": [
+        "Everything in Crew & Fam Supporter",
+        "15% permanent member discount on all merch",
+        "Vote on upcoming merch colorways & 3D mascot outfits",
+        "Monthly BTS vlogs & bonus Critter × Jenn Q&A streams",
+        "Priority shoutouts & VIP Discord lounge access"
+      ],
+      "ctaLabel": "Become an All-Access VIP",
+      "discordRole": {
+        "name": "All-Access VIP",
+        "styledName": "💖 All-Access VIP",
+        "colorHex": "#DE1C69",
+        "channels": [
+          "#crew-fam-lounge",
+          "#early-drop-links",
+          "#member-wallpapers",
+          "#vip-lounge",
+          "#vip-colorway-votes"
+        ]
+      },
+      "welcomeEmailOrConfirmationNote": "Welcome to the All-Access VIP inner circle! Your permanent 15% merch discount is live on critterxjenn.shop whenever you're signed in. Link your Discord account to unlock the VIP Lounge & Colorway Votes channels, and jump into our pinned Welcome Post to cast your first vote!"
+    }
+  ],
+  "discordIntegration": {
+    "fourthwallPath": "Apps → Discord (or Memberships → Settings → Discord)",
+    "roleHierarchyReminder": "In Discord Server Settings → Roles, drag the Fourthwall bot role ABOVE both 'Crew & Fam Supporter' and 'All-Access VIP' so automatic role assignment works without permission errors.",
+    "roles": [
+      {
+        "tierName": "Crew & Fam Supporter",
+        "discordRoleName": "Crew & Fam Supporter",
+        "altRoleNameWithEmoji": "❤️ Crew & Fam Supporter",
+        "hexColor": "#C91320"
+      },
+      {
+        "tierName": "All-Access VIP",
+        "discordRoleName": "All-Access VIP",
+        "altRoleNameWithEmoji": "💖 All-Access VIP",
+        "hexColor": "#DE1C69"
+      }
+    ],
+    "recommendedChannels": [
+      {
+        "name": "#crew-fam-lounge",
+        "access": "Crew & Fam Supporter + All-Access VIP",
+        "purpose": "Unified member hangout for Critter Crew & Owa Fam"
+      },
+      {
+        "name": "#early-drop-links",
+        "access": "Crew & Fam Supporter + All-Access VIP",
+        "purpose": "24-hour early access drop links & restock pings"
+      },
+      {
+        "name": "#member-wallpapers",
+        "access": "Crew & Fam Supporter + All-Access VIP",
+        "purpose": "Monthly Critter & Jenn 3D mascot phone/desktop wallpapers"
+      },
+      {
+        "name": "#vip-lounge",
+        "access": "All-Access VIP",
+        "purpose": "VIP hangout, Q&A question submissions & priority shoutout queue"
+      },
+      {
+        "name": "#vip-colorway-votes",
+        "access": "All-Access VIP",
+        "purpose": "Official merch colorway, garment & 3D mascot outfit polls"
+      }
+    ]
+  },
+  "welcomePost": {
+    "title": "Welcome to the Critter × Jenn Club! (Start Here)",
+    "visibility": "All Members (Crew & Fam Supporter + All-Access VIP)",
+    "pinned": true,
+    "recommendedCoverImage": "assets/banners/hero-banner.jpg",
+    "bodyMarkdown": "Hey **Critter Crew** & **Owa Fam** — welcome home!\n\nThank you SO much for becoming a founding member of the **Critter × Jenn Club**. Whether you're repping Crimson & Shadow Black with Critter Crew, Berry Pink & Warm Cream with Owa Fam, or rocking both, you're officially part of the inner circle.\n\n### Your Quick-Start Member Checklist\n1. **Auto Merch Discount:** Stay logged in with your member email on `critterxjenn.shop` to get **10% off** (Crew & Fam Supporter) or **15% off** (All-Access VIP) automatically on every hoodie, crewneck, tee, beanie, cap & sticker.\n2. **24-Hour Early Drops:** Whenever a new collection or limited collab goes live, your early-access link drops right here in the Member Feed and in Discord 24 hours before the public launch.\n3. **Claim Your Discord Role:** Open your Fourthwall account settings and link your Discord to instantly unlock your **Crew & Fam Supporter** or **All-Access VIP** badge and private channels.\n4. **VIP Perks (All-Access VIP):** Watch for our monthly BTS vlogs, bonus Critter × Jenn Q&A stream dates, priority shoutouts, and official votes on our next merch colorways & 3D mascot outfits!\n\nDrop a comment below with which crew you're repping (**Critter Crew**, **Owa Fam**, or **Both!**) and what merch piece you're hyped to grab first. Love y'all!\n\n— **Critter & Jenn**",
+    "plainTextBody": "Hey Critter Crew & Owa Fam — welcome home!\n\nThank you SO much for becoming a founding member of the Critter × Jenn Club. Whether you're repping Crimson & Shadow Black with Critter Crew, Berry Pink & Warm Cream with Owa Fam, or rocking both, you're officially part of the inner circle.\n\nYour Quick-Start Member Checklist:\n1. Auto Merch Discount: Stay logged in with your member email on critterxjenn.shop to get 10% off (Crew & Fam Supporter) or 15% off (All-Access VIP) automatically on every hoodie, crewneck, tee, beanie, cap & sticker.\n2. 24-Hour Early Drops: Whenever a new collection or limited collab goes live, your early-access link drops right here in the Member Feed and in Discord 24 hours before the public launch.\n3. Claim Your Discord Role: Open your Fourthwall account settings and link your Discord to instantly unlock your Crew & Fam Supporter or All-Access VIP badge and private channels.\n4. VIP Perks (All-Access VIP): Watch for our monthly BTS vlogs, bonus Critter × Jenn Q&A stream dates, priority shoutouts, and official votes on our next merch colorways & 3D mascot outfits!\n\nDrop a comment below with which crew you're repping (Critter Crew, Owa Fam, or Both!) and what merch piece you're hyped to grab first. Love y'all!\n\n— Critter & Jenn",
+    "dayOnePoll": {
+      "visibility": "All-Access VIP (or All Members for Launch Week)",
+      "question": "Which 3D Mascot Outfit + Merch Colorway should we drop next?",
+      "options": [
+        "Midnight Crimson Varsity Jacket (Critter × Jenn Collab)",
+        "Cozy Pastel Berry & Cream Lounge Set (Owa Fam)",
+        "Stealth Charcoal & Neon Red Gaming Hoodie (Critter Crew)",
+        "Matching Duo Plush Beanie & Scarf Bundle"
+      ]
+    }
+  },
+  "navigationAndHomepage": {
+    "headerNavLabel": "Memberships",
+    "expectedFourthwallPageSlug": "/supporters",
+    "navigationCheckNote": "When Memberships is enabled in Fourthwall, check Site design → Navigation → Header to confirm 'Memberships' appears cleanly alongside Shop / Collections. If not auto-added, add a Header link labeled 'Memberships' pointing to the native Memberships page.",
+    "homepageSection": {
+      "kicker": "Unified Fan Club • Both Communities",
+      "heading": "Critter × Jenn Memberships",
+      "body": "Join one cozy club for both Critter Crew & Owa Fam—unlock 24-hour early drops, 10%–15% off all merch, Discord roles, exclusive posts, and VIP colorway votes.",
+      "primaryButtonLabel": "Explore Memberships"
+    }
+  },
+  "fourthwallSetupChecklist": [
+    "Keep store in 'Coming soon' mode throughout setup.",
+    "Open Memberships in the Fourthwall sidebar (note if gated behind Stripe/payout onboarding — never enter fake tax/banking info).",
+    "Set Club Name to 'Critter × Jenn Club' and paste landingPage.headline + landingPage.subheadline.",
+    "Create Tier 1: 'Crew & Fam Supporter' at $5/month, enable 10% automatic member merch discount, paste shortDescription and all 4 perks.",
+    "Create Tier 2: 'All-Access VIP' at $12/month, mark as featured/most popular if supported, enable 15% automatic member merch discount, paste shortDescription and all 5 perks.",
+    "Draft/publish welcomePost.title + welcomePost.bodyMarkdown pinned for All Members (with assets/banners/hero-banner.jpg as cover).",
+    "Verify 'Memberships' link in Site design → Header navigation and add homepage CTA section if desired.",
+    "Once user authorizes Discord OAuth in Apps → Discord, map both tiers to 'Crew & Fam Supporter' (#C91320) and 'All-Access VIP' (#DE1C69)."
+  ]
+}

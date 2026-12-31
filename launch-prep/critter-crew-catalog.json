@@ -1,0 +1,233 @@
+{
+  "brand": "Critter Crew",
+  "store": "critterxjenn.shop",
+  "fourthwallAdminUrl": "https://admin.fourthwall.com/store/critterandjenn/",
+  "storefrontMode": "coming_soon",
+  "existingProductsPreserved": [
+    "Critter Crew Classic Black Tee"
+  ],
+  "palette": {
+    "crimson": "#C91320",
+    "crimsonDeep": "#69070D",
+    "jetBlack": "#0D0C0C",
+    "charcoal": "#3F3F46",
+    "charcoalDark": "#27272A"
+  },
+  "printReadyAssets": {
+    "shieldLogoPrint": {
+      "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-logo-3000w.png",
+      "relativePath": "assets/print-ready/critter-crew/critter-crew-logo-3000w.png",
+      "dimensionsPx": [3000, 2376],
+      "dpi": 300,
+      "mode": "RGBA",
+      "sourceAuditNotes": "Cleaned 119,311 stray low-alpha (1-15) background haze pixels from source logo, de-fringed white premultiplication halo along outer crimson bevel so dark garments print with zero ghosting, trimmed to shield bbox with uniform 36px clean transparent margin, and exported at 3000px wide / 300 DPI."
+    },
+    "clawPatchEmbroidery": {
+      "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-claw-patch-embroidery.png",
+      "relativePath": "assets/print-ready/critter-crew/critter-crew-claw-patch-embroidery.png",
+      "dimensionsPx": [2000, 1258],
+      "dpi": 300,
+      "mode": "RGBA",
+      "threadColorHex": "#C91320",
+      "sourceAuditNotes": "Extracted exact 3-claw emblem from official Critter Crew shield, smoothly upscaled and slightly boldened for satin/tatami embroidery stitch safety with zero needle-breaking hairlines, rendered in single solid crimson #C91320 on pure transparent background with uniform 80px margin at 300 DPI."
+    }
+  },
+  "products": [
+    {
+      "id": "critter-crew-shield-hoodie",
+      "title": "Critter Crew Shield Hoodie",
+      "slug": "critter-crew-shield-hoodie",
+      "category": "Hoodies",
+      "recommendedBlank": "Heavyweight / Classic Pullover Hoodie (e.g., Fourthwall Heavyweight Hoodie, Cotton Heritage M2580, or Gildan 18500)",
+      "priceUsd": 54.0,
+      "compareAtPriceUsd": null,
+      "visibility": "Public",
+      "collections": [
+        "Critter Crew",
+        "Critter x Jenn Collab"
+      ],
+      "colorways": [
+        {
+          "name": "Jet Black",
+          "hex": "#0D0C0C",
+          "default": true,
+          "fourthwallFallback": "Black"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3F3F46",
+          "default": false,
+          "fourthwallFallback": "Dark Heather / Charcoal Heather"
+        }
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+      "decoration": {
+        "method": "DTG",
+        "placement": "Front chest, centered (~10.5-11 in wide, ~3 in below collar seam)",
+        "artworkFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-logo-3000w.png",
+        "artworkRelativePath": "assets/print-ready/critter-crew/critter-crew-logo-3000w.png"
+      },
+      "galleryImages": [
+        {
+          "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\critter-crew-lookbook.jpg",
+          "relativePath": "assets/banners/critter-crew-lookbook.jpg",
+          "role": "lifestyle_lookbook",
+          "alt": "Critter 3D mascot wearing the Jet Black Critter Crew Shield Hoodie"
+        }
+      ],
+      "shortTagline": "Heavyweight fleece • Crimson & Chrome chest emblem",
+      "description": "Lock in for late-night streams, marathon gaming sessions, and everyday comfort in the official Critter Crew Shield Hoodie. Built on a cozy heavyweight pullover fleece blank and finished with the bold Crimson & Chrome Critter Crew shield emblem centered on the chest, this is the flagship uniform of the Crew.\n\nDetails:\n• Plush, heavyweight cotton-poly fleece with a soft brushed interior\n• Double-lined hood with matching drawcords and roomy front kangaroo pocket\n• Crisp, high-resolution front chest shield print engineered for rich color on dark fabric\n• Relaxed unisex fit (size up one for an oversized stream-day fit)\n• Care: Machine wash cold inside-out, tumble dry low\n\nEvery order includes a personal post-purchase Thank-You Video from Critter & Jenn! Crew & Fam Members automatically save 10% (Supporter) or 15% (All-Access VIP) at checkout."
+    },
+    {
+      "id": "critter-crew-cozy-crewneck",
+      "title": "Critter Crew Cozy Crewneck",
+      "slug": "critter-crew-cozy-crewneck",
+      "category": "Sweatshirts",
+      "recommendedBlank": "Heavyweight / Classic Crewneck Sweatshirt (e.g., Cotton Heritage M2480, Independent SS3000, or Gildan 18000)",
+      "priceUsd": 48.0,
+      "compareAtPriceUsd": null,
+      "visibility": "Public",
+      "collections": [
+        "Critter Crew"
+      ],
+      "colorways": [
+        {
+          "name": "Jet Black",
+          "hex": "#0D0C0C",
+          "default": true,
+          "fourthwallFallback": "Black"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3F3F46",
+          "default": false,
+          "fourthwallFallback": "Dark Heather / Charcoal"
+        }
+      ],
+      "sizes": ["S", "M", "L", "XL", "2XL", "3XL"],
+      "decoration": {
+        "method": "DTG",
+        "placement": "Front chest, centered (~10.5 in wide)",
+        "artworkFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-logo-3000w.png",
+        "artworkRelativePath": "assets/print-ready/critter-crew/critter-crew-logo-3000w.png"
+      },
+      "galleryImages": [],
+      "shortTagline": "Soft-brushed heavyweight fleece • Official Critter Crew chest crest",
+      "description": "All the warmth of our flagship hoodie in a clean, no-bulk streetwear silhouette. The Critter Crew Cozy Crewneck pairs ultra-soft brushed fleece with ribbed collar, cuffs, and waistband—topped off with the official Crimson & Chrome Critter Crew shield right across the chest.\n\nDetails:\n• Mid-to-heavyweight cotton-poly fleece for year-round comfort\n• Rib-knit collar, cuffs, and hem that hold their shape wash after wash\n• High-definition centered Critter Crew shield print on front chest\n• Classic unisex fit—true to size or size up for a relaxed cozy drape\n• Care: Machine wash cold inside-out, tumble dry low\n\nEvery order includes a personal Thank-You Video from Critter & Jenn! Crew & Fam Members automatically save 10% (Supporter) or 15% (All-Access VIP) at checkout."
+    },
+    {
+      "id": "critter-crew-claw-patch-beanie",
+      "title": "Critter Crew Claw-Patch Beanie",
+      "slug": "critter-crew-claw-patch-beanie",
+      "category": "Headwear",
+      "recommendedBlank": "Embroidered Cuffed Ribbed Knit Beanie (e.g., Yupoong 1501KC or Otto Cap 82-480)",
+      "priceUsd": 24.0,
+      "compareAtPriceUsd": null,
+      "visibility": "Public",
+      "collections": [
+        "Critter Crew"
+      ],
+      "colorways": [
+        {
+          "name": "Black",
+          "hex": "#0D0C0C",
+          "default": true,
+          "fourthwallFallback": "Black"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#27272A",
+          "default": false,
+          "fourthwallFallback": "Dark Heather Grey / Charcoal"
+        }
+      ],
+      "sizes": ["One Size"],
+      "decoration": {
+        "method": "Embroidery",
+        "placement": "Centered on front cuff (~2.2-2.5 in wide, single-color crimson #C91320 satin stitch)",
+        "artworkFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-claw-patch-embroidery.png",
+        "artworkRelativePath": "assets/print-ready/critter-crew/critter-crew-claw-patch-embroidery.png",
+        "alternateFullColorPatchArtwork": "assets/print-ready/critter-crew/critter-crew-logo-3000w.png"
+      },
+      "galleryImages": [
+        {
+          "path": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\banners\\critter-beanie-lookbook.jpg",
+          "relativePath": "assets/banners/critter-beanie-lookbook.jpg",
+          "role": "lifestyle_lookbook",
+          "alt": "Critter 3D mascot wearing the Charcoal ribbed Critter Crew Claw-Patch Beanie"
+        }
+      ],
+      "shortTagline": "Cuffed ribbed knit • Bold crimson embroidered 3-claw emblem",
+      "description": "Top off your fit with the signature Critter Crew Claw-Patch Beanie. Knitted in a snug, stretchy ribbed cuff profile and stitched right on the front with the bold triple-claw slash mark in signature Critter Crimson, it is warm, subtle, and instantly recognizable on cam or out in the wild.\n\nDetails:\n• Soft, warm 100% turbo acrylic ribbed knit with classic fold-over cuff\n• High-density embroidered crimson 3-claw emblem centered on front cuff\n• Form-fitting stretch construction—comfortable one-size-fits-most fit\n• Hypoallergenic knit that keeps its shape through cold weather and stream marathons\n• Care: Hand wash cold, lay flat to dry\n\nEvery order includes a personal Thank-You Video from Critter & Jenn! Crew & Fam Members automatically save 10% (Supporter) or 15% (All-Access VIP) at checkout."
+    },
+    {
+      "id": "critter-crew-classic-dad-cap",
+      "title": "Critter Crew Classic Dad Cap",
+      "slug": "critter-crew-classic-dad-cap",
+      "category": "Headwear",
+      "recommendedBlank": "Classic Embroidered Dad Hat (e.g., Yupoong 6245CM Low-Profile Cotton Twill Dad Cap)",
+      "priceUsd": 26.0,
+      "compareAtPriceUsd": null,
+      "visibility": "Public",
+      "collections": [
+        "Critter Crew"
+      ],
+      "colorways": [
+        {
+          "name": "Black",
+          "hex": "#0D0C0C",
+          "default": true,
+          "fourthwallFallback": "Black"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3F3F46",
+          "default": false,
+          "fourthwallFallback": "Dark Grey / Charcoal"
+        }
+      ],
+      "sizes": ["One Size"],
+      "decoration": {
+        "method": "Embroidery",
+        "placement": "Front crown, centered (~2.5-2.75 in wide, single-color crimson #C91320 embroidery)",
+        "artworkFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-claw-patch-embroidery.png",
+        "artworkRelativePath": "assets/print-ready/critter-crew/critter-crew-claw-patch-embroidery.png"
+      },
+      "galleryImages": [],
+      "shortTagline": "Low-profile cotton twill • Crisp crimson embroidered 3-claw mark",
+      "description": "Low-key streetwear energy with unmistakable Critter Crew attitude. Our Classic Dad Cap features an unstructured 6-panel chino cotton twill crown, a pre-curved visor, and crisp crimson triple-claw embroidery front and center so you can rep the Crew anywhere.\n\nDetails:\n• 100% chino cotton twill with soft unstructured 6-panel low-profile crown\n• Clean satin-stitched crimson 3-claw emblem embroidered on front panel\n• Pre-curved brim and adjustable strap with antique metal buckle\n• Breathable embroidered eyelets—built for everyday wear and headset comfort\n• Care: Spot clean with mild soap and cold water\n\nEvery order includes a personal Thank-You Video from Critter & Jenn! Crew & Fam Members automatically save 10% (Supporter) or 15% (All-Access VIP) at checkout."
+    },
+    {
+      "id": "critter-crew-die-cut-sticker",
+      "title": "Critter Crew Die-Cut Sticker",
+      "slug": "critter-crew-die-cut-sticker",
+      "category": "Accessories",
+      "recommendedBlank": "Kiss-Cut / Die-Cut Glossy Vinyl Sticker (3\"×3\" or 4\"×4\")",
+      "priceUsd": 5.5,
+      "priceRangeNotes": "Single default variant at $5.50 (or $5.00 for 3\"×3\" and $6.00 for 4\"×4\" if multi-size enabled)",
+      "compareAtPriceUsd": null,
+      "visibility": "Public",
+      "collections": [
+        "Critter Crew"
+      ],
+      "colorways": [
+        {
+          "name": "Glossy Vinyl",
+          "hex": "#FFFFFF",
+          "default": true,
+          "fourthwallFallback": "White Glossy Vinyl"
+        }
+      ],
+      "sizes": ["3\"×3\"", "4\"×4\""],
+      "decoration": {
+        "method": "Die-Cut / Kiss-Cut Vinyl Print",
+        "placement": "Full sticker contour with crisp white vinyl border",
+        "artworkFile": "C:\\Users\\thech\\.gemini\\antigravity\\scratch\\critterxjenn-shop\\assets\\print-ready\\critter-crew\\critter-crew-logo-3000w.png",
+        "artworkRelativePath": "assets/print-ready/critter-crew/critter-crew-logo-3000w.png"
+      },
+      "galleryImages": [],
+      "shortTagline": "Weatherproof glossy vinyl • Official Critter Crew shield contour",
+      "description": "Deck out your gaming PC, laptop, water bottle, controller dock, or notebook with the official Critter Crew Die-Cut Sticker. Printed on thick, weatherproof glossy vinyl with razor-crisp Crimson & Chrome shield detail and an easy-peel kiss-cut backing.\n\nDetails:\n• High-opacity, bubble-free glossy vinyl with crisp contour cut\n• Water-resistant and scratch-resistant finish built for daily gear\n• Vibrant high-res print of the official Critter Crew shield logo\n• Easy-peel backing—great as a standalone rep or cart add-on\n\nEvery order includes a personal Thank-You Video from Critter & Jenn! Crew & Fam Members automatically save 10% (Supporter) or 15% (All-Access VIP) at checkout."
+    }
+  ]
+}

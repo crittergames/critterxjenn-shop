@@ -1023,8 +1023,8 @@
 
             <model-viewer
               id="mascotViewer"
-              src="assets/models/critter-black.glb"
-              alt="Interactive 3D Mascot Viewer"
+              src="assets/models/critter-hoodie.glb"
+              alt="Interactive 3D Merch Try-On Viewer"
               camera-controls
               auto-rotate
               auto-rotate-delay="1000"
@@ -1032,11 +1032,11 @@
               shadow-intensity="1"
               shadow-softness="0.85"
               exposure="1.05"
-              camera-orbit="0deg 84deg 3.6m"
-              camera-target="0m 0.9m 0m"
+              camera-orbit="0deg 85deg 3.65m"
+              camera-target="0m 0m 0m"
               field-of-view="36deg"
-              min-camera-orbit="auto auto 1.8m"
-              max-camera-orbit="auto auto 5.5m"
+              min-camera-orbit="auto auto 1.9m"
+              max-camera-orbit="auto auto 5.2m"
               interaction-prompt="none">
             </model-viewer>
 
@@ -1067,15 +1067,19 @@
             </div>
 
             <div>
-              <p class="control-label">2. Switch 3D Outfit</p>
+              <p class="control-label">2. Pick Merch Outfit</p>
               <div class="pill-row">
-                <button type="button" class="pick-btn active-dark" data-outfit="black">
-                  Shadow Black
-                  <small>Rigged Model #6 / #2</small>
+                <button type="button" class="pick-btn active-dark" data-outfit="hoodie">
+                  Hoodie
+                  <small>Shield / Varsity • $54</small>
                 </button>
-                <button type="button" class="pick-btn" data-outfit="crimson">
-                  Crimson Accent
-                  <small>Rigged Model #8 / #4</small>
+                <button type="button" class="pick-btn" data-outfit="crewneck-beanie">
+                  Crewneck + Beanie
+                  <small>$48 • $24</small>
+                </button>
+                <button type="button" class="pick-btn" data-outfit="tee-cap">
+                  Tee + Dad Cap
+                  <small>$30 • $26</small>
                 </button>
               </div>
             </div>
@@ -1346,7 +1350,7 @@
   </aside>
 
   <script>
-    // 1. Interactive 3D Mascot Wardrobe Logic
+    // 1. Interactive 3D Merch Try-On Wardrobe Logic
     const MODELS = {
       critter: {
         brand: 'critter',
@@ -1355,8 +1359,9 @@
         ctaClass: 'btn btn-critter',
         filter: 'critter',
         outfits: {
-          black: { label: 'Shadow Black', src: 'assets/models/critter-black.glb' },
-          crimson: { label: 'Crimson Accent', src: 'assets/models/critter-crimson.glb' }
+          hoodie: { label: 'Shield Hoodie ($54)', src: 'assets/models/critter-hoodie.glb' },
+          'crewneck-beanie': { label: 'Crewneck + Beanie', src: 'assets/models/critter-crewneck-beanie.glb' },
+          'tee-cap': { label: 'Black Tee + Dad Cap', src: 'assets/models/critter-tee-cap.glb' }
         }
       },
       jenn: {
@@ -1366,14 +1371,15 @@
         ctaClass: 'btn btn-owa',
         filter: 'owa',
         outfits: {
-          black: { label: 'Shadow Black', src: 'assets/models/jenn-black.glb' },
-          crimson: { label: 'Crimson Accent', src: 'assets/models/jenn-crimson.glb' }
+          hoodie: { label: 'Varsity Hoodie ($54)', src: 'assets/models/jenn-hoodie.glb' },
+          'crewneck-beanie': { label: 'Crewneck + Beanie', src: 'assets/models/jenn-crewneck-beanie.glb' },
+          'tee-cap': { label: 'Pink Tee + Star Cap', src: 'assets/models/jenn-tee-cap.glb' }
         }
       }
     };
 
     let curChar = 'critter';
-    let curOutfit = 'black';
+    let curOutfit = 'hoodie';
     const stage = document.getElementById('wardrobeStage');
     const viewer = document.getElementById('mascotViewer');
     const badge = document.getElementById('stageBadge');
@@ -1407,8 +1413,8 @@
       b.addEventListener('click', () => { curOutfit = b.dataset.outfit; updateWardrobe(); })
     );
     function applyCameraFrame() {
-      viewer.cameraOrbit = '0deg 84deg 3.6m';
-      viewer.cameraTarget = '0m 0.9m 0m';
+      viewer.cameraOrbit = '0deg 85deg 3.65m';
+      viewer.cameraTarget = '0m 0m 0m';
       viewer.fieldOfView = '36deg';
       if (typeof viewer.jumpCameraToGoal === 'function') viewer.jumpCameraToGoal();
     }
